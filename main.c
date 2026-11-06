@@ -7,10 +7,16 @@
 
 int     main(void)
 {
-    char str1[10];
-    char str2[10];
+    char str1[100] = "44.6sIUG6475nf^&$OUstr\0";
+    int i;
 
-    printf("ft = %d, %s\n", ft_strlcpy(str1, "", 10), str1);
-    printf("OG = %d, %s\n", strlcpy(str2, "", 10), str2);
+    i = 0;
+    while (str1[i])
+    {
+        printf("%c", ft_toupper(str1[i]));
+        i++;
+    }
+    printf("\n\n");
+    printf("%d", ft_toupper(EOF));
     return (0);
 }

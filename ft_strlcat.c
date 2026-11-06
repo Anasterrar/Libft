@@ -2,15 +2,21 @@
 
 size_t  ft_strlcat(char *dest, char *src, size_t size)
 {
+    size_t s;
     size_t i;
-    
+    size_t y;
+
     i = 0;
-    while (dest[i] && i < size)
+    while (dest[i])
         i++;
-    while (i < size && src[i] && size > 0)
+    s = i + ft_strlen(src);
+    y = 0;
+    while (src[i] && i < size - 1)
     {
-        dest[i] = src[i];
+        dest[i] = src[y];
         i++;
+        y++;
     }
-    return (ft_strlen(dest) + ft_strlen(src));
+    dest[i] = '\0';
+    return (s);
 }
