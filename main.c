@@ -13,10 +13,10 @@ int     main(void)
     i = 0;
     while (str1[i])
     {
-        printf("%c", ft_toupper(str1[i]));
+        printf("%c", ft_tolower(str1[i]));
         i++;
     }
     printf("\n\n");
-    printf("%d", ft_toupper(EOF));
+    printf("%d", ft_tolower(EOF));
     return (0);
 }
