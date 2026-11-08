@@ -2,13 +2,11 @@
 
 int     main(void)
 {
-    char data[] = { 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 };
-    const unsigned int size = 10;
-    char * r1 =  memchr(data, 40, 10);
-    char * r2 =  memchr(data, 50, 10);
-    char * r3 =  ft_memchr(data, 40, 10);
-    char * r4 =  ft_memchr(data, 40, 10);
-    printf("memchr: %d, %d\n", *r1, *r2);
-    printf("ft_memchr: %d, %d\n", *(r3 + 1), *(r3 + 2));
+    char data[] = {10, 20, 30, 40, 50, 60, 70, 80, 90, 100};
+    char data2[] = {10, 20, 30, 40, 50, 10, 70, 80, 90, 100};
+    size_t s = 1;
+    printf("strnstr: %s\n", strstr("Lorem ipsum blablabla lips rips", "b"));
+    printf("ft_strnstr: %s\n", ft_strnstr("Lorem ipsum blablabla lips rips", "b", 100));
+    
     return (0);
 }
