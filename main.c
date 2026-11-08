@@ -1,12 +1,8 @@
 #include "libft.h"
 
-int     main(void)
+int     main(int argc, char **argv)
 {
-    char data[] = {10, 20, 30, 40, 50, 60, 70, 80, 90, 100};
-    char data2[] = {10, 20, 30, 40, 50, 10, 70, 80, 90, 100};
-    size_t s = 1;
-    printf("strnstr: %s\n", strstr("Lorem ipsum blablabla lips rips", "b"));
-    printf("ft_strnstr: %s\n", ft_strnstr("Lorem ipsum blablabla lips rips", "b", 100));
-    
+    printf("atoi: %d\n", atoi(argv[1]));
+    printf("ft_atoi: %d\n", ft_atoi(argv[1]));
     return (0);
 }

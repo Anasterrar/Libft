@@ -1,10 +1,21 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strnstr.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/09 00:06:01 by annaoui           #+#    #+#             */
+/*   Updated: 2026/11/09 00:06:01 by annaoui          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 #include "libft.h"
 
-char *ft_strnstr(char *str, char *substr, size_t n)
+char	*ft_strnstr(char *str, char *substr, size_t n)
 {
-	size_t i;
-	size_t y;
-	size_t j;
+	size_t	i;
+	size_t	y;
+	size_t	j;
 
 	if (!substr[0])
 		return (str);
