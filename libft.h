@@ -36,3 +36,4 @@ void	*ft_memchr(void *pointer, int searched, size_t size);
 int		ft_memcmp(void *pointer1, void *pointer2, size_t size);
 char	*ft_strnstr(char *str, char *substr, size_t n);
 int		ft_atoi(char *str);
+void	*ft_calloc(size_t elementCount, size_t elementSize);
