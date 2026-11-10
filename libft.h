@@ -37,3 +37,4 @@ int		ft_memcmp(const void *pointer1, const void *pointer2, size_t size);
 char	*ft_strnstr(const char *str, const char *substr, size_t n);
 int		ft_atoi(const char *str);
 void	*ft_calloc(size_t elementCount, size_t elementSize);
+char	*ft_substr(char const *s, unsigned int start, size_t len);

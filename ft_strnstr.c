@@ -18,7 +18,7 @@ char	*ft_strnstr(const char *str, const char *substr, size_t n)
 	size_t	j;
 
 	if (!substr[0])
-		return ((char*)str);
+		return ((char *) str);
 	i = 0;
 	while (i < n && str[i])
 	{
@@ -32,7 +32,7 @@ char	*ft_strnstr(const char *str, const char *substr, size_t n)
 				y++;
 			}
 			if (y == ft_strlen(substr))
-				return ((char*)&str[i]);
+				return ((char *) &str[i]);
 		}
 		i++;
 	}
