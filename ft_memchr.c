@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-void	*ft_memchr(void *pointer, int searched, size_t size)
+void	*ft_memchr(const void *pointer, int searched, size_t size)
 {
 	size_t			i;
 	unsigned char	*p;

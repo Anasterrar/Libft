@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-char	*ft_strrchr(char *str, int c)
+char	*ft_strrchr(const char *str, int c)
 {
 	int	i;
 
@@ -19,7 +19,7 @@ char	*ft_strrchr(char *str, int c)
 	while (i >= 0)
 	{
 		if (str[i] == c)
-			return (&str[i]);
+			return ((char*)&str[i]);
 		i--;
 	}
 	return (NULL);

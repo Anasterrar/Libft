@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-static int	get_sign(char *str, int *i)
+static int	get_sign(const char *str, int *i)
 {
 	int	sign;
 
@@ -29,7 +29,7 @@ static int	get_sign(char *str, int *i)
 	return (sign);
 }
 
-int	ft_atoi(char *str)
+int	ft_atoi(const char *str)
 {
 	int	i;
 	int	sign;

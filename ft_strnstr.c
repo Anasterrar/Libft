@@ -11,14 +11,14 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-char	*ft_strnstr(char *str, char *substr, size_t n)
+char	*ft_strnstr(const char *str, const char *substr, size_t n)
 {
 	size_t	i;
 	size_t	y;
 	size_t	j;
 
 	if (!substr[0])
-		return (str);
+		return ((char*)str);
 	i = 0;
 	while (i < n && str[i])
 	{
@@ -32,7 +32,7 @@ char	*ft_strnstr(char *str, char *substr, size_t n)
 				y++;
 			}
 			if (y == ft_strlen(substr))
-				return (&str[i]);
+				return ((char*)&str[i]);
 		}
 		i++;
 	}

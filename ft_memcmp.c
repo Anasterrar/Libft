@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-int	ft_memcmp(void *pointer1, void *pointer2, size_t size)
+int	ft_memcmp(const void *pointer1, const void *pointer2, size_t size)
 {
 	size_t			i;
 	unsigned char	*p1;

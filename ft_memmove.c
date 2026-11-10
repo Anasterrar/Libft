@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-void	*ft_memmove(void *dest, void *src, size_t size)
+void	*ft_memmove(void *dest, const void *src, size_t size)
 {
 	size_t			i;
 	unsigned char	*d;
