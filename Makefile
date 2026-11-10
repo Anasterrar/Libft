@@ -27,7 +27,8 @@ SRCS =	ft_isalnum.c \
 		ft_memset.c \
 		ft_strlen.c \
 		ft_toupper.c \
-		ft_substr.c
+		ft_substr.c \
+		ft_strjoin.c
 
 OBJ = $(SRCS:.c=.o)
 
