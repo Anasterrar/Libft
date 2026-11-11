@@ -9,15 +9,10 @@
 /*   Updated: 2026/11/11 04:12:04 by annaoui          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
 
 int	main(int argc, char **argv)
 {
-	char	*n;
 
-	n = ft_itoa(ft_atoi(argv[1]));
-	printf("Nbr: |%s|\n", n);
-	free(n);
 	return (0);
 }
