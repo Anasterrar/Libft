@@ -17,7 +17,8 @@ t_list	*create_lst(int size)
 	t_list	*tmp;
 	int		i;
 	int	l[size];
-
+	if (size == 0)
+		return (NULL);
 	i = 0;
 	l[i] = i + 1;
 	lst = ft_lstnew(&l[i]);
@@ -32,7 +33,7 @@ t_list	*create_lst(int size)
 	}
 	return (lst);
 }
-/* !!!!!! REMETTRE VOID * pour le struct !!!!!!*/
+
 void	print_lst(t_list *lst)
 {
 	t_list *tmp;
@@ -48,6 +49,8 @@ void	print_lst(t_list *lst)
 
 int	main(int argc, char **argv)
 {
-	print_lst(create_lst(atoi(argv[1])));
+	t_list *list = create_lst(atoi(argv[1]));
+	print_lst(list);
+	printf("SIZE = %d\n", ft_lstsize(list));
 	return (0);
 }
