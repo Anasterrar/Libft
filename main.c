@@ -1,9 +1,21 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/11 04:12:04 by annaoui           #+#    #+#             */
+/*   Updated: 2026/11/11 04:12:04 by annaoui          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
-int     main(int argc, char **argv)
+int	main(int argc, char **argv)
 {
-    char *trimmed = ft_strtrim(argv[1], argv[2]);
-    printf("str: |%s|\n", trimmed);
-    free(trimmed);
-    return (0);
+	ft_putendl_fd("Number:", 1);
+	ft_putnbr_fd(atoi(argv[1]), 1);
+	ft_putchar_fd('\n', 1);
+	return (0);
 }
