@@ -6,7 +6,7 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/11 04:12:04 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 00:12:25 by username        ###   ########.fr        */
+/*   Updated: 2026/11/12 00:17:52 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,8 +52,10 @@ void	print_lst(t_list *lst)
 int	main(int argc, char **argv)
 {
 	t_list	*list = create_lst(atoi(argv[1]));
+	t_list	*last = ft_lstlast(list);
 
 	print_lst(list);
 	printf("SIZE = %d\n", ft_lstsize(list));
+	printf("LAST = %d\n", *(int *) last->content);
 	return (0);
 }

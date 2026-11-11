@@ -38,7 +38,9 @@ SRCS =	ft_isalnum.c \
 		ft_strmapi.c \
 		ft_striteri.c \
 		ft_lstnew.c \
-		ft_lstadd_front.c
+		ft_lstadd_front.c \
+		ft_lstsize.c \
+		ft_lstlast.c
 
 OBJ = $(SRCS:.c=.o)
 
