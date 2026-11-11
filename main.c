@@ -14,8 +14,5 @@
 
 int	main(int argc, char **argv)
 {
-	ft_putendl_fd("Number:", 1);
-	ft_putnbr_fd(atoi(argv[1]), 1);
-	ft_putchar_fd('\n', 1);
 	return (0);
 }
