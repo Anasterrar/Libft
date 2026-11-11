@@ -43,6 +43,7 @@ SRCS =	ft_isalnum.c \
 		ft_lstlast.c \
 		ft_lstadd_back.c \
 		ft_lstdelone.c \
+		ft_lstclear.c
 
 OBJ = $(SRCS:.c=.o)
 
