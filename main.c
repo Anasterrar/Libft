@@ -14,5 +14,10 @@
 
 int	main(int argc, char **argv)
 {
+	char	*n;
+
+	n = ft_itoa(ft_atoi(argv[1]));
+	printf("Nbr: |%s|\n", n);
+	free(n);
 	return (0);
 }

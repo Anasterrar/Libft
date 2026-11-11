@@ -33,7 +33,8 @@ SRCS =	ft_isalnum.c \
 		ft_putchar_fd.c \
 		ft_putstr_fd.c \
 		ft_putnbr_fd.c \
-		ft_splite.c
+		ft_splite.c \
+		ft_itoa.c
 
 OBJ = $(SRCS:.c=.o)
 
