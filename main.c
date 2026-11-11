@@ -1,14 +1,15 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/11 04:12:04 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/11 04:12:04 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   main.c                                            :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/11 04:12:04 by username         #+#    #+#              */
+/*   Updated: 2026/11/12 00:12:25 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 t_list	*create_lst(int size)
@@ -16,7 +17,8 @@ t_list	*create_lst(int size)
 	t_list	*lst;
 	t_list	*tmp;
 	int		i;
-	int	l[size];
+	int		l[size];
+
 	if (size == 0)
 		return (NULL);
 	i = 0;
@@ -36,12 +38,12 @@ t_list	*create_lst(int size)
 
 void	print_lst(t_list *lst)
 {
-	t_list *tmp;
+	t_list	*tmp;
 
 	tmp = lst;
 	while (tmp != NULL)
 	{
-		printf(">>%d<<\n|\n", *(int*)(tmp->content));
+		printf(">>%d<<\n|\n", *(int *)(tmp->content));
 		tmp = tmp->next;
 	}
 	printf(">>NULL<<\n");
@@ -49,7 +51,8 @@ void	print_lst(t_list *lst)
 
 int	main(int argc, char **argv)
 {
-	t_list *list = create_lst(atoi(argv[1]));
+	t_list	*list = create_lst(atoi(argv[1]));
+
 	print_lst(list);
 	printf("SIZE = %d\n", ft_lstsize(list));
 	return (0);

@@ -1,17 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_memcmp.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 00:05:29 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/09 00:05:29 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_memcmp.c                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/09 00:05:29 by username         #+#    #+#              */
+/*   Updated: 2026/11/12 00:12:00 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
-int	ft_memcmp(const void *pointer1, const void *pointer2, size_t size)
+int	ft_memcmp(const void *ptr1, const void *ptr2, size_t size)
 {
 	size_t			i;
 	unsigned char	*p1;
@@ -19,8 +20,8 @@ int	ft_memcmp(const void *pointer1, const void *pointer2, size_t size)
 
 	if (!size)
 		return (0);
-	p1 = (unsigned char *) pointer1;
-	p2 = (unsigned char *) pointer2;
+	p1 = (unsigned char *) ptr1;
+	p2 = (unsigned char *) ptr2;
 	i = 0;
 	while (i < size)
 	{
