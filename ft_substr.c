@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-int	min(int a, int b)
+static int	ft_min(int a, int b)
 {
 	if (a < b)
 		return (a);
@@ -23,7 +23,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	int		sublen;
 	char	*substring;
 
-	sublen = min(len, (ft_strlen(s) - start + 1));
+	sublen = ft_min(len, (ft_strlen(s) - start + 1));
 	if (sublen <= 0)
 		return (NULL);
 	substring = malloc(sizeof(char) * (sublen + 1));

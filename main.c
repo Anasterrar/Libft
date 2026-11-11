@@ -2,8 +2,8 @@
 
 int     main(int argc, char **argv)
 {
-    char *str = ft_strjoin("Hello_", "");
-    printf("Str: %s\n", str);
-    free(str);
+    char *trimmed = ft_strtrim(argv[1], argv[2]);
+    printf("str: |%s|\n", trimmed);
+    free(trimmed);
     return (0);
 }
