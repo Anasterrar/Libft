@@ -6,7 +6,7 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/09 00:06:16 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 01:01:52 by username        ###   ########.fr        */
+/*   Updated: 2026/11/12 01:29:04 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,3 +64,4 @@ void			ft_lstadd_back(t_list **lst, t_list *new);
 void			ft_lstdelone(t_list *lst, void (*del)(void *));
 void			ft_lstclear(t_list **lst, void (*del)(void *));
 void			ft_lstiter(t_list *lst, void (*f)(void *));
+t_list			*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
