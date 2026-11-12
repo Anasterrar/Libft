@@ -12,7 +12,8 @@
 
 #include "libft.h"
 
-static t_list	*error(void *new_content, t_list **new_list, void (*del)(void *))
+static t_list	*error(void *new_content, t_list **new_list,
+void (*del)(void *))
 {
 	if (new_content)
 		del(new_content);
