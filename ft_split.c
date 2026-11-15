@@ -1,14 +1,15 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_split.c                                         :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/11 06:12:57 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/11 06:12:57 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_split.c                                        :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/11 06:12:57 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/15 03:53:13 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 static char	**free_all(char **splitted, int size)
@@ -54,6 +55,7 @@ static char	**malloc_array(char const *s, char c, int *array_size)
 	char	**array;
 
 	i = 0;
+	size = 0;
 	while (s[i])
 	{
 		if (s[i] == c)

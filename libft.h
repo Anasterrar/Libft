@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   libft.h                                           :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/09 00:06:16 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 01:45:13 by username        ###   ########.fr        */
+/*   Created: 2026/11/09 00:06:16 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/15 03:37:03 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
+#include <stdint.h>
 
 typedef struct s_list
 {
@@ -65,4 +66,4 @@ void			ft_lstdelone(t_list *lst, void (*del)(void *));
 void			ft_lstclear(t_list **lst, void (*del)(void *));
 void			ft_lstiter(t_list *lst, void (*f)(void *));
 t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
-					void(*del)(void *));
+					void (*del)(void *));

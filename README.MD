@@ -27,8 +27,3 @@ The library provides a collection of reusable C functions.
 ## Resources
 
 - [Koor.fr](https://koor.fr) — C programming tutorials and documentation.
-
-### AI Usage
-
-All the code in this project was written entirely by me, without AI assistance.
-AI was only used to generate test suites to verify the implementation, particularly to identify edge cases and test unusual inputs.

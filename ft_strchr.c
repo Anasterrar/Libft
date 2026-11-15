@@ -1,14 +1,15 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strchr.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 00:05:45 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/09 00:05:45 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_strchr.c                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/09 00:05:45 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/14 23:37:23 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strchr(const char *str, int c)
@@ -19,8 +20,10 @@ char	*ft_strchr(const char *str, int c)
 	while (str[i])
 	{
 		if (str[i] == c)
-			return ((char *) &str[i]);
+			return ((char *) & str[i]);
 		i++;
 	}
+	if (str[i] == c)
+		return ((char *) & str[i]);
 	return (NULL);
 }

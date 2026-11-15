@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   ft_lstmap.c                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/12 01:03:49 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 01:27:36 by username        ###   ########.fr        */
+/*   Created: 2026/11/12 01:03:49 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/15 05:42:19 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_node;
 	void	*new_content;
 
-	if (!lst || !f || !del)
+	if (!lst || !f)
 		return (NULL);
 	new_list = NULL;
 	tmp = lst;

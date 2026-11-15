@@ -1,48 +1,37 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strtrim.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 06:07:46 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/10 06:07:46 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_strtrim.c                                      :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/10 06:07:46 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/15 03:47:56 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
-static size_t	ft_max(size_t a, size_t b)
+static size_t	*ft_get_data(char const *s1, char const *set)
 {
-	if (a >= b)
-		return (a);
-	return (b);
-}
-
-static size_t	*get_data(char const *s1, char const *set)
-{
-	size_t	i;
-	size_t	trimmed;
 	size_t	*data;
+	size_t	start;
+	size_t	end;
+	size_t	len;
 
-	i = 0;
-	trimmed = 0;
+	len = ft_strlen(s1);
+	start = 0;
+	while (s1[start] && ft_strchr(set, s1[start]))
+		start++;
+	end = len;
+	while (end > start && ft_strchr(set, s1[end - 1]))
+		end--;
 	data = malloc(sizeof(size_t) * 3);
 	if (!data)
 		return (NULL);
-	while (ft_strchr(set, s1[i]))
-	{
-		i++;
-		trimmed++;
-	}
-	data[1] = ft_max(i, 0);
-	i = ft_max(ft_strlen(s1), 1) - 1;
-	while (ft_strchr(set, s1[i]) && i > data[1])
-	{
-		i--;
-		trimmed++;
-	}
-	data[2] = ft_max(i, 0);
-	data[0] = ft_max(ft_strlen(s1) - trimmed, 1);
+	data[0] = end - start;
+	data[1] = start;
+	data[2] = end;
 	return (data);
 }
 
@@ -52,7 +41,9 @@ char	*ft_strtrim(char const *s1, char const *set)
 	size_t	*data;
 	char	*trimmed;
 
-	data = get_data(s1, set);
+	if (!s1 || !set)
+		return (NULL);
+	data = ft_get_data(s1, set);
 	if (!data)
 		return (NULL);
 	trimmed = malloc(sizeof(char) * (data[0] + 1));
@@ -61,13 +52,13 @@ char	*ft_strtrim(char const *s1, char const *set)
 		free(data);
 		return (NULL);
 	}
-	i = data[1];
-	while (i <= data[2])
+	i = 0;
+	while (i < data[0])
 	{
-		trimmed[i - data[1]] = s1[i];
+		trimmed[i] = s1[data[1] + i];
 		i++;
 	}
-	trimmed[i - data[1]] = '\0';
+	trimmed[i] = '\0';
 	free(data);
 	return (trimmed);
 }

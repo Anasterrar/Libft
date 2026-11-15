@@ -1,14 +1,15 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_atoi.c                                          :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 00:04:50 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/09 00:04:50 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_atoi.c                                         :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/09 00:04:50 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/15 04:12:37 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 static int	get_sign(const char *str, int *i)
@@ -16,7 +17,7 @@ static int	get_sign(const char *str, int *i)
 	int	sign;
 
 	sign = 1;
-	while (str[*i] == ' ')
+	while (str[*i] == ' ' || (str[*i] >= 9 && str[*i] <= 13))
 		(*i)++;
 	if (str[*i] == '+' || str[*i] == '-')
 	{

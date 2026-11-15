@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   ft_memcmp.c                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/09 00:05:29 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 00:12:00 by username        ###   ########.fr        */
+/*   Created: 2026/11/09 00:05:29 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/15 03:07:38 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,11 +23,11 @@ int	ft_memcmp(const void *ptr1, const void *ptr2, size_t size)
 	p1 = (unsigned char *) ptr1;
 	p2 = (unsigned char *) ptr2;
 	i = 0;
-	while (i < size)
+	while (i < size - 1)
 	{
 		if (p1[i] != p2[i])
 			return (p1[i] - p2[i]);
 		i++;
 	}
-	return (p1[i] - p2[i]);
+	return ((unsigned char) p1[i] - (unsigned char) p2[i]);
 }
