@@ -1,5 +1,5 @@
 
-*This activity has been created as part of the 42 curriculum by annaoui.*
+*This activity has been created as part of the 42 curriculum by <annaoui>.*
 
 ## Description
 
