@@ -6,14 +6,14 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 01:03:49 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/21 04:48:14 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/21 05:10:33 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static t_list * error(void * new_content, t_list * *new_list,
-	void	(*del)(void *))
+static t_list	*error(void *new_content, t_list **new_list,
+	void (*del)(void *))
 {
 	if (new_content)
 		del(new_content);
@@ -28,7 +28,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_node;
 	void	*new_content;
 
-	if (!lst || !f || !del)
+	if (!lst || !f)
 		return (NULL);
 	new_list = NULL;
 	tmp = lst;
