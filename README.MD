@@ -3,7 +3,7 @@
 
 ## Description
 
-This project consists of creating a C library containing reusable functions 42 curriculum.
+This project consists of creating a C library containing reusable functions, some from libc, as part of our curriculum at 42.
 
 ## Instructions
 
@@ -19,10 +19,6 @@ Available commands:
 - `make clean`: Remove object files.
 - `make fclean`: Remove object files and the library.
 - `make re`: Recompile the library from scratch.
-
-## Library
-
-The library provides a collection of reusable C functions.
 
 ## Resources
 
