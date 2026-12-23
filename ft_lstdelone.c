@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 00:39:35 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/15 04:03:39 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/23 23:38:20 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ void	ft_lstdelone(t_list *lst, void (*del)(void *))
 {
 	if (!lst || !del)
 		return ;
-	if (lst->content)
-		del(lst->content);
+	del(lst->content);
 	free(lst);
 }
